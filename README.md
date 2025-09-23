@@ -1,3 +1,3 @@
 solving project euler problems
 
-[<img src="https://projecteuler.net/profile/zcserei.png">]
+![Project Euler badge](https://projecteuler.net/profile/zcserei.png)
